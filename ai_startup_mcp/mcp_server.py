@@ -653,5 +653,9 @@ def all_in_one_startup_report(
 
     return result
 
-if __name__ == "__main__":
+def main():
     mcp.run(transport="stdio")
+
+
+if __name__ == "__main__":
+    main()
