@@ -1,2 +1,51 @@
+Python
+pycache/
+*.py[cod]
+*$py.class
+*.so
+
+Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+Environment variables and secrets
 .env
-__pycache__
+.env.*
+!.env.example
+*.pem
+*.key
+IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+Logs
+*.log
+logs/
+Temporary files
+*.tmp
+*.bak
+*.swp
+Jupyter
+.ipynb_checkpoints/
