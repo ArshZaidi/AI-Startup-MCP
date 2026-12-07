@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "ai-startup-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "An AI-powered MCP server for startup validation, market research, competitor analysis, and more."
 readme = "README.md"
 requires-python = ">=3.10"
